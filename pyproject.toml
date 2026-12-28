@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bharat-agent-guard"
+version = "0.1.0"
+description = "Zero-dependency India DPDP PII guardrails, consent-artifact verification, and UPI agentic mandate policy engine for AI apps."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Dravon", email = "274879411+shamkian0326-creator@users.noreply.github.com"}
+]
+keywords = ["india", "dpdp", "upi", "ondc", "pii", "ai-agents", "fintech", "compliance"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.scripts]
+bharat-guard = "bharat_agent_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bharat_agent_guard*"]
